@@ -6,3 +6,4 @@ Fill-in-the-blanks Quiz:
 5. The ________ branch in Git typically represents the stable and production-ready version of the codebase, serving as the primary reference point for development and releases.
 6. A merge ________ occurs in Git when there are conflicting changes between different branches or commits, requiring manual intervention to resolve the discrepancies and complete the merge process.
 Show less
+Team2 branch update
